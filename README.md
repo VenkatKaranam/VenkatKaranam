@@ -1,10 +1,10 @@
 # Hi there 👋, I'm Venkat  
 
 💻 **Software Development Engineer | 3 Years Experience**  
-Passionate about building scalable, high-performance web applications with a strong foundation in **JavaScript (ES6+), TypeScript, PHP, Go, and SQL**. Proficient in **React.js, Next.js, Node.js, Express.js, CodeIgniter**, and experienced in **REST APIs, microservices, MVC architecture, and OOP**.  
+Passionate about building scalable, high-performance web applications with a strong foundation in **JavaScript (ES6+), TypeScript, PHP, and SQL**. Proficient in **React.js, Next.js, Node.js, Express.js, CodeIgniter**, and experienced in **REST APIs, microservices, MVC architecture, and OOP**.  
 
 ### 🛠 Tech Stack  
-- **Programming Languages:** JavaScript (ES6+), TypeScript, PHP, Go  
+- **Programming Languages:** JavaScript (ES6+), TypeScript, PHP 
 - **Backend Development:** Node.js, Express.js, MVC architecture, ORMs, CodeIgniter, Laravel   
 - **Frontend Development:** React.js, Next.js, jQuery, HTML5, CSS3, Bootstrap, SASS, LESS, Vite, Babel, Webpack
 - **Databases:** MySQL, Firebase, MongoDB  
