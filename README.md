@@ -1,16 +1,23 @@
-## Hi there 👋
+# Hi there 👋, I'm Venkat  
 
-<!--
-**VenkatKaranam/VenkatKaranam** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+💻 **Software Development Engineer | 3 Years Experience**  
+Passionate about building scalable, high-performance web applications with a strong foundation in **JavaScript (ES6+), TypeScript, PHP, Go, and SQL**. Proficient in **React.js, Next.js, Node.js, Express.js, CodeIgniter**, and experienced in **REST APIs, microservices, MVC architecture, and OOP**.  
 
-Here are some ideas to get you started:
+### 🛠 Tech Stack  
+- **Programming Languages:** JavaScript (ES6+), TypeScript, PHP, Go  
+- **Backend Development:** Node.js, Express.js, MVC architecture, Sequelize ORM, CodeIgniter  
+- **Frontend Development:** React.js, Next.js, jQuery, HTML5, CSS3, Bootstrap, SASS, LESS  
+- **Databases:** MySQL, Firebase, MongoDB  
+- **Tools/Platforms:** AWS, GitHub, Linux, Notion, Postman  
+- **Design Tools:** Figma, Adobe XD, Adobe Photoshop  
+- **Miscellaneous:** Data structures, REST APIs, Webpack, Babel, Memcached, Redis  
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+⚡ Skilled in **responsive UI development, payment gateway integration, and codebase optimization**. Familiar with **AWS, CI/CD pipelines, Git, Docker, and Redis**.  
+
+---
+
+### 📬 Open to Connect & Opportunities  
+I’m always open to connecting with professionals, collaborating on projects, and exploring new opportunities in **frontend, backend, and full-stack development**.  
+
+📧 **Email:** [karanamvasu871@gmail.com](mailto:karanamvasu871@gmail.com)  
+🔗 **LinkedIn:** [Venkat Karanam](https://www.linkedin.com/in/venkat-karanam-65485a211/)  
