@@ -5,12 +5,12 @@ Passionate about building scalable, high-performance web applications with a str
 
 ### 🛠 Tech Stack  
 - **Programming Languages:** JavaScript (ES6+), TypeScript, PHP, Go  
-- **Backend Development:** Node.js, Express.js, MVC architecture, Sequelize ORM, CodeIgniter  
-- **Frontend Development:** React.js, Next.js, jQuery, HTML5, CSS3, Bootstrap, SASS, LESS  
+- **Backend Development:** Node.js, Express.js, MVC architecture, ORMs, CodeIgniter, Laravel   
+- **Frontend Development:** React.js, Next.js, jQuery, HTML5, CSS3, Bootstrap, SASS, LESS, Vite, Babel, Webpack
 - **Databases:** MySQL, Firebase, MongoDB  
 - **Tools/Platforms:** AWS, GitHub, Linux, Notion, Postman  
 - **Design Tools:** Figma, Adobe XD, Adobe Photoshop  
-- **Miscellaneous:** Data structures, REST APIs, Webpack, Babel, Memcached, Redis  
+- **Miscellaneous:** Data structures, REST APIs, Memcached, Redis  
 
 ⚡ Skilled in **responsive UI development, payment gateway integration, and codebase optimization**. Familiar with **AWS, CI/CD pipelines, Git, Docker, and Redis**.  
 
